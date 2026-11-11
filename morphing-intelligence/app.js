@@ -11,7 +11,7 @@ const WEEKS = [
           {id:'w1-james', label:'James, Introduction to <i>Plasticity</i> · 12 pp', path:'week1-james-introduction-plasticity.pdf', title:'James, Introduction to Plasticity: The Promise of Explosion'}]},
   {n:2, date:'Nov 13', title:'Ch. 1, “g: Intelligence and Genetic Fate”',
    files:[{id:'w2', label:'Malabou, Ch. 1 · 38 pp', path:'week2-ch1-g.pdf', title:'Ch. 1, g: Intelligence and Genetic Fate'},
-          {id:'w2-gould', label:'Gould, <i>The Mismeasure of Man</i>, ch. 6', pending:true}]},
+          {id:'w2-gould', label:'Gould, <i>The Mismeasure of Man</i>, ch. 6 · 89 pp', path:'week2-gould-mismeasure-ch6.pdf', title:'Gould, The Mismeasure of Man, ch. 6: The Real Error of Cyril Burt'}]},
   {n:3, date:'Nov 20', title:'Ch. 2, “The ‘Blue Brain’”',
    files:[{id:'w3', label:'Malabou, Ch. 2 · 42 pp', path:'week3-ch2-blue-brain.pdf', title:'Ch. 2, The “Blue Brain”'},
           {id:'w3-markram', label:'Markram, “The Blue Brain Project” (2006)', pending:true}]},
