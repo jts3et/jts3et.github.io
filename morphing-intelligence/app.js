@@ -14,7 +14,7 @@ const WEEKS = [
           {id:'w2-gould', label:'Gould, <i>The Mismeasure of Man</i>, ch. 6 · 89 pp', path:'week2-gould-mismeasure-ch6.pdf', title:'Gould, The Mismeasure of Man, ch. 6: The Real Error of Cyril Burt'}]},
   {n:3, date:'Nov 20', title:'Ch. 2, “The ‘Blue Brain’”',
    files:[{id:'w3', label:'Malabou, Ch. 2 · 42 pp', path:'week3-ch2-blue-brain.pdf', title:'Ch. 2, The “Blue Brain”'},
-          {id:'w3-markram', label:'Markram, “The Blue Brain Project” (2006)', pending:true}]},
+          {id:'w3-markram', label:'Markram, “The Blue Brain Project” (2006) · 8 pp', path:'week3-markram-blue-brain-project.pdf', title:'Markram, The Blue Brain Project'}]},
   {break:true, text:'Nov 27 · no meeting (Thanksgiving)'},
   {n:4, date:'Dec 4', title:'Ch. 3, “Like a Pollock Painting”',
    files:[{id:'w4', label:'Malabou, Ch. 3 · 42 pp', path:'week4-ch3-pollock.pdf', title:'Ch. 3, Like a Pollock Painting'},
