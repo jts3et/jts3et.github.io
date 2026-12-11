@@ -22,7 +22,7 @@ const WEEKS = [
    files:[{id:'w4', label:'Malabou, Ch. 3 · 42 pp', path:'week4-ch3-pollock.pdf', title:'Ch. 3, Like a Pollock Painting'},
           {id:'w5', label:'Malabou, Conclusion + Postscript · 26 pp', path:'week5-conclusion-postscript.pdf', title:'Conclusion and Postscript'},
           {id:'w6-derrida', label:'Derrida, “A Time for Farewells” · 23 pp', path:'week6-derrida-preface-future-of-hegel.pdf', title:'Derrida, A Time for Farewells: Heidegger (read by) Hegel (read by) Malabou'},
-          {id:'w5-freud', label:'Freud, “One of the Difficulties of Psycho-Analysis” (1917)', pending:true}]},
+          {id:'w5-freud', label:'Freud, “One of the Difficulties of Psycho-Analysis” (1917) · 7 pp', path:'week5-freud-one-of-the-difficulties.pdf', title:'Freud, One of the Difficulties of Psycho-Analysis'}]},
   {n:0, date:'Notes', title:'Endnotes for all chapters of <i>Morphing Intelligence</i>',
    files:[{id:'notes', label:'Endnotes · 22 pp', path:'endnotes.pdf', title:'Endnotes, Morphing Intelligence'}]}
 ];
